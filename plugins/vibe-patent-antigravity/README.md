@@ -2,7 +2,7 @@
 
 Turn your code into a U.S. provisional patent application, and request review and filing by a registered patent attorney.
 
-This plugin connects Antigravity to the Vibe Patent MCP server and adds a `code-to-patent` skill. The agent reads your repository on your machine and sends Vibe Patent the assembled software specification text, not the repository.
+This plugin connects Antigravity to the Vibe Patent MCP server and adds a `code-to-patent` skill. Your coding agent prepares a software specification from your repository and adds it to your Vibe Patent disclosure.
 
 ## Setup
 
@@ -17,7 +17,7 @@ Open your project and ask the agent:
 
 ## What it can do
 
-Intake from a conversation, document or code repository; preliminary AI patent assessment (eligibility, prior art search, differences, obviousness); drafting a provisional specification; and requesting attorney review and filing.
+Intake from a conversation, document or code repository; preliminary AI patent assessment (eligibility, prior art search, differences, obviousness); drafting a provisional patent application specification; and requesting attorney review and patent application filing.
 
 ## Documentation
 

@@ -18,7 +18,7 @@ Setup guides for Claude, Grok Build, Antigravity and other MCP clients: https://
 
 ## Plugins
 
-Each plugin connects the client to Vibe Patent and adds a `code-to-patent` skill. The client's agent reads your repository on your machine and sends Vibe Patent the assembled software specification text, not the repository.
+Each plugin connects the client to Vibe Patent and adds a `code-to-patent` skill. Your coding agent prepares a software specification from your repository and adds it to your Vibe Patent disclosure.
 
 | Plugin | Client |
 | --- | --- |
@@ -32,7 +32,7 @@ After installing, open your project and ask the agent:
 
 ## Pricing
 
-AI analysis and drafting are free during the pilot program, subject to daily usage limits. Attorney review, filing, and government fees are separate and are shown at checkout on vibepatent.ai.
+AI analysis and drafting are free during the pilot program, subject to daily usage limits. Attorney review, patent application filing, and government fees are separate and are shown at checkout on vibepatent.ai.
 
 AI outputs are preliminary drafts for information only and for the purpose of seeking further legal advice from a registered patent practitioner. Use of Vibe Patent does not create an attorney-client relationship.
 
