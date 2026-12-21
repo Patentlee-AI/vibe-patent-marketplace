@@ -5,7 +5,7 @@ description: Turns the current repository into a Vibe Patent software specificat
 
 # Code to patent disclosure
 
-Use this workflow to prepare a Vibe Patent disclosure from the repository open in Cursor.
+Use this workflow to prepare a Vibe Patent disclosure from the repository open in the editor.
 
 1. Call `vibe_patent_prepare_repo_disclosure` and follow the returned `drafting_brief` exactly. The brief is the authority on content, structure and rules.
 2. Read the repository locally and assemble the software specification as the brief describes. The repository itself is never sent to Vibe Patent.

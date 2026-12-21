@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vibe-patent",
+  "displayName": "Vibe Patent",
+  "version": "1.0.0",
+  "description": "Turn your code into a U.S. provisional patent application, with review and filing by a registered patent attorney.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Prepare a patent disclosure from this repo with Vibe Patent."
+  ],
+  "author": {
+    "name": "Patrick IP Law",
+    "url": "https://vibepatent.ai"
+  },
+  "homepage": "https://vibepatent.ai",
+  "repository": "https://github.com/Patentlee-AI/vibe-patent-marketplace",
+  "license": "Apache-2.0",
+  "keywords": [
+    "patent",
+    "legal",
+    "provisional",
+    "uspto",
+    "ip"
+  ]
+}
