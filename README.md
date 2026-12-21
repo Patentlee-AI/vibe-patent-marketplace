@@ -44,4 +44,4 @@ Support: support@vibepatent.ai
 
 ## License
 
-The plugin configuration and skill files in this repository are licensed under the [Apache License 2.0](LICENSE). The license covers only these files. It does not cover the Vibe Patent service, its server software, or its content, and it grants no rights in the Vibe Patent name, logo or other trademarks, which remain the property of Patrick IP Law (see [NOTICE](NOTICE)). Use of the Vibe Patent service is governed by the [Terms of Service](https://vibepatent.ai/terms) and [Privacy Policy](https://vibepatent.ai/privacy).
+The plugin configuration and skill files in this repository are licensed under the [Apache License 2.0](LICENSE). The license covers only these files. It does not cover the Vibe Patent service, its server software, or its content, and it grants no rights in the Vibe Patent name, logo or other trademarks, which remain the property of Patentlee AI Technologies Corp. (see [NOTICE](NOTICE)). Use of the Vibe Patent service is governed by the [Terms of Service](https://vibepatent.ai/terms) and [Privacy Policy](https://vibepatent.ai/privacy).
