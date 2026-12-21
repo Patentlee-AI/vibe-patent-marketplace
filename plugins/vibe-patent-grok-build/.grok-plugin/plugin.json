@@ -7,12 +7,11 @@
     "url": "https://vibepatent.ai"
   },
   "homepage": "https://vibepatent.ai",
+  "repository": "https://github.com/Patentlee-AI/vibe-patent-marketplace",
   "license": "Apache-2.0",
   "keywords": [
-    "patent",
-    "legal",
-    "provisional",
-    "uspto",
-    "ip"
+    "vibe patent",
+    "vibepatent",
+    "vibe patent disclosure"
   ]
 }
