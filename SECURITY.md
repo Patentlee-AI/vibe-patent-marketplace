@@ -11,11 +11,11 @@ If you discover a security vulnerability in the Vibe Patent plugin or MCP server
 ## Scope
 
 In scope:
-- The plugin in this repository (`plugins/vibe-patent-cursor`)
+- The plugins in this repository (`plugins/vibe-patent-cursor`, `plugins/vibe-patent-grok-build`, `plugins/vibe-patent-antigravity`)
 - The hosted Vibe Patent MCP server (`https://api.vibepatent.ai/functions/v1/api-v1-mcp-server`) and its sign-in server (`https://oauth.vibepatent.ai`)
 
 Out of scope:
-- Third-party AI providers and clients (for example Anthropic, OpenAI, Cursor). Report those to the respective vendor.
+- Third-party AI providers and clients (for example Anthropic, OpenAI, xAI, Google). Report those to the respective vendor.
 - Issues requiring a compromised user device or a stolen account credential or OAuth token.
 
 ## Sensitive Disclosure Content
